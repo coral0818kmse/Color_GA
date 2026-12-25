@@ -618,7 +618,7 @@ if st.session_state.is_finished:
 
 else:
     # --- 通常の操作画面 ---
-    st.session_state.participant_name = st.text_input("👤 実験参加者名（必須）", st.session_state.participant_name)
+    st.session_state.participant_name = st.text_input("👤 参加者番号（必須）", st.session_state.participant_name)
 
     st.header("1. ベース色を選択 👆")
 
